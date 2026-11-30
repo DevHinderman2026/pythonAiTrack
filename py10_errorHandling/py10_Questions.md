@@ -1,16 +1,12 @@
 # py10 Questions
 
-Type your answer on the line under each question. Use your own words. One to three sentences is enough. Save this file in your py10_errorHandling folder and push it with your programs.
-
-Answer these yourself. You can run code to check an answer after you write it.
-
-## Part 1. How Python works
+Type your answer on the line under each question. Use your own words. One or two sentences is enough. For multiple choice, type the letter and one sentence saying why.
 
 ### 1. What is an exception? What happens if a program does not handle one?
 
 Answer:
 
-### 2. How do you read a traceback? Where do you find the type of error?
+### 2. When you read a traceback, where do you find the type of error?
 
 Answer:
 
@@ -18,38 +14,17 @@ Answer:
 
 Answer:
 
-### 4. Why is it better to write except ValueError than a plain except?
+### 4. Why is a reusable input function like get_int useful?
 
 Answer:
 
-### 5. What is a reusable input function? Why is it useful?
+### 5. In Step 5 you moved the int line above the try. What happened, and why?
 
 Answer:
 
-## Part 2. Your programs
-
-### 6. In crash.py, what type of error did you get when you typed two, and which line caused it?
-
-Answer:
-
-### 7. Explain how get_int keeps asking until it gets a good answer, and how it stops.
-
-Answer:
-
-### 8. In Step 6 you moved the int line above the try. What happened, and why?
-
-Answer:
-
-### 9. In average.py, what would cause a ZeroDivisionError, and what does the program do about it?
-
-Answer:
-
-## Part 3. Read the code
-
-### 10. The user types 7. What does this program print? Then answer again if the user types seven.
+### 6. Read this code. The user types seven. What happens?
 
 ```python
-# Input and Output
 try:
     count = int(input("Count: "))
     print("You typed", count)
@@ -58,18 +33,8 @@ except ValueError:
 print("Done")
 ```
 
-Answer:
-
-### 11. What does this program print? Write the output exactly.
-
-```python
-# Processing and Output
-numbers = [3, 0, 5]
-for n in numbers:
-    try:
-        print(10 // n)
-    except ZeroDivisionError:
-        print("Skip")
-```
+A) It prints You typed seven, then Done
+B) It prints Not a whole number, then Done
+C) The program crashes
 
 Answer:

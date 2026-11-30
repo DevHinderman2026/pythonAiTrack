@@ -1,69 +1,37 @@
 # py04 Questions
 
-Type your answer on the line under each question. Use your own words. One to three sentences is enough. Save this file in your py04_loops folder and push it with your programs.
-
-Answer these yourself. You can run code to check an answer after you write it.
-
-## Part 1. How Python works
+Type your answer on the line under each question. Use your own words. One or two sentences is enough. For multiple choice, type the letter and one sentence saying why.
 
 ### 1. When does a while loop stop?
 
 Answer:
 
-### 2. What is the difference between a counter and a running total? Where do both need to be set to 0?
+### 2. What is the difference between a counter and a running total?
 
 Answer:
 
-### 3. What numbers does range(1, 5) give? How would you change it to count from 1 to 5?
+### 3. What numbers does range(1, 5) give?
+
+A) 1, 2, 3, 4, 5
+B) 1, 2, 3, 4
+C) 0, 1, 2, 3, 4
 
 Answer:
 
-### 4. What does continue do inside a loop?
+### 4. What is an infinite loop, and how do you stop one?
 
 Answer:
 
-### 5. What is an infinite loop? How do you stop one in the terminal?
+### 5. In Step 5 you took out the plus 1. How many stars did 3 guesses print, and why?
 
 Answer:
 
-## Part 2. Your programs
-
-### 6. guess.py has two while loops. What does each one repeat, and what makes each one stop?
-
-Answer:
-
-### 7. In Step 5 you changed the chart loop. How many stars did 3 guesses print, and why?
-
-Answer:
-
-### 8. In savings.py, why does a deposit of 0 not count as a week?
-
-Answer:
-
-## Part 3. Read the code
-
-### 9. What does this program print? Write the output exactly.
+### 6. Read this code. How many times does the print line inside the loop run? What is the biggest number it prints?
 
 ```python
-# Output: a short list
 for i in range(1, 4):
     print(i * 2)
 print("End")
-```
-
-Answer:
-
-### 10. What does this program print? Write the output exactly.
-
-```python
-# Processing: a counter and a running total
-count = 0
-total = 0
-while count < 3:
-    count = count + 1
-    total = total + count
-# Output
-print(count, total)
 ```
 
 Answer:

@@ -1,12 +1,12 @@
 # py03 Questions
 
-Type your answer on the line under each question. Use your own words. One to three sentences is enough. Save this file in your py03_ifStatements folder and push it with your programs.
-
-Answer these yourself. You can run code to check an answer after you write it.
-
-## Part 1. How Python works
+Type your answer on the line under each question. Use your own words. One or two sentences is enough. For multiple choice, type the letter and one sentence saying why.
 
 ### 1. What does a comparison like `score >= 60` give back?
+
+A) A number
+B) True or False
+C) The word score
 
 Answer:
 
@@ -18,38 +18,17 @@ Answer:
 
 Answer:
 
-### 4. In an if, elif, else chain, what happens if more than one of the checks would be True?
+### 4. In grades.py, why does the range check use or instead of and?
 
 Answer:
 
-### 5. What is the difference between and and or?
+### 5. In Step 5 you moved the D check to the top. What letter did 87 get, and why?
 
 Answer:
 
-### 6. Why should a program use .lower() before it checks if the day is Tuesday?
-
-Answer:
-
-## Part 2. Your programs
-
-### 7. In grades.py, why does the range check use or?
-
-Answer:
-
-### 8. In Step 5 you moved the D check to the top. What letter did 87 get, and why?
-
-Answer:
-
-### 9. In movie.py, why are the Tuesday check and the 3D check separate if statements?
-
-Answer:
-
-## Part 3. Read the code
-
-### 10. What does this program print? Write the output exactly.
+### 6. Read this code. The score is 75. Which print line inside the chain runs, and does Done print? Explain in one sentence.
 
 ```python
-# Processing and Output
 score = 75
 if score >= 90:
     print("A")
@@ -60,20 +39,6 @@ elif score >= 60:
 else:
     print("F")
 print("Done")
-```
-
-Answer:
-
-### 11. What does this program print? Write the output exactly.
-
-```python
-# Processing and Output
-age = 70
-day = "Tuesday"
-if age >= 65:
-    print("Senior price")
-if day == "tuesday":
-    print("Tuesday deal")
 ```
 
 Answer:
